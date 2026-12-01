@@ -1,0 +1,67 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #eaf2f8;
+}
+
+header, footer {
+    background: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #263b5e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #e67e22;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    form {
+        width: 100%;
+    }
+}
